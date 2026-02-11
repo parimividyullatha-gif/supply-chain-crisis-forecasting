@@ -1,0 +1,4 @@
+Dataset,MAE,RMSE,MAPE
+Clean Dataset,10.99,13.78,7.51%
+COVID Dataset,24.29,31.03,15.18%
+TradeWar Dataset,13.21,15.22,11.57%

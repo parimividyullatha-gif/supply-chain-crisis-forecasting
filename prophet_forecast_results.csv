@@ -1,0 +1,4 @@
+Scenario,Dataset_Type,MAE,RMSE,MAPE
+Clean,full,20.9512,26.7209,14.29
+COVID,full,17.6791,24.0856,10.96
+TradeWar,full,34.1251,42.1907,26.01
